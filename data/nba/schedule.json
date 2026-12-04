@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sport": "nba",
-  "updatedAt": "2026-12-03T06:43:09.237Z",
+  "updatedAt": "2026-12-04T07:40:40.018Z",
   "range": {
-    "start": "2026-12-03",
-    "end": "2027-04-02"
+    "start": "2026-12-04",
+    "end": "2027-04-03"
   },
   "teams": [
     {
@@ -249,75 +249,6 @@
     }
   ],
   "games": [
-    {
-      "id": 21718245,
-      "date": "2026-12-03",
-      "datetime": "2026-12-04T00:30:00.000Z",
-      "season": 2026,
-      "home": {
-        "id": 16,
-        "name": "Miami Heat",
-        "abbreviation": "MIA"
-      },
-      "away": {
-        "id": 30,
-        "name": "Washington Wizards",
-        "abbreviation": "WAS"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "status": "2026-12-04T00:30:00Z",
-      "postseason": false,
-      "postponed": false
-    },
-    {
-      "id": 21718246,
-      "date": "2026-12-03",
-      "datetime": "2026-12-04T01:00:00.000Z",
-      "season": 2026,
-      "home": {
-        "id": 5,
-        "name": "Chicago Bulls",
-        "abbreviation": "CHI"
-      },
-      "away": {
-        "id": 6,
-        "name": "Cleveland Cavaliers",
-        "abbreviation": "CLE"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "status": "2026-12-04T01:00:00Z",
-      "postseason": false,
-      "postponed": false
-    },
-    {
-      "id": 21718248,
-      "date": "2026-12-03",
-      "datetime": "2026-12-04T03:00:00.000Z",
-      "season": 2026,
-      "home": {
-        "id": 25,
-        "name": "Portland Trail Blazers",
-        "abbreviation": "POR"
-      },
-      "away": {
-        "id": 29,
-        "name": "Utah Jazz",
-        "abbreviation": "UTA"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "status": "2026-12-04T03:00:00Z",
-      "postseason": false,
-      "postponed": false
-    },
     {
       "id": 24974479,
       "date": "2026-12-04",
@@ -19382,6 +19313,52 @@
         "away": 0
       },
       "status": "2027-04-03T02:30:00Z",
+      "postseason": false,
+      "postponed": false
+    },
+    {
+      "id": 21719161,
+      "date": "2027-04-03",
+      "datetime": "2027-04-03T21:00:00.000Z",
+      "season": 2026,
+      "home": {
+        "id": 21,
+        "name": "Oklahoma City Thunder",
+        "abbreviation": "OKC"
+      },
+      "away": {
+        "id": 19,
+        "name": "New Orleans Pelicans",
+        "abbreviation": "NOP"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "status": "2027-04-03T21:00:00Z",
+      "postseason": false,
+      "postponed": false
+    },
+    {
+      "id": 21719162,
+      "date": "2027-04-03",
+      "datetime": "2027-04-03T23:00:00.000Z",
+      "season": 2026,
+      "home": {
+        "id": 22,
+        "name": "Orlando Magic",
+        "abbreviation": "ORL"
+      },
+      "away": {
+        "id": 30,
+        "name": "Washington Wizards",
+        "abbreviation": "WAS"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "status": "2027-04-03T23:00:00Z",
       "postseason": false,
       "postponed": false
     }

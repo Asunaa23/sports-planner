@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sport": "nba",
-  "updatedAt": "2026-12-04T20:33:54.650Z",
+  "updatedAt": "2026-12-05T06:56:33.754Z",
   "range": {
-    "start": "2026-12-04",
-    "end": "2027-04-03"
+    "start": "2026-12-05",
+    "end": "2027-04-04"
   },
   "teams": [
     {
@@ -249,52 +249,6 @@
     }
   ],
   "games": [
-    {
-      "id": 24974479,
-      "date": "2026-12-04",
-      "datetime": "2026-12-05T00:00:00.000Z",
-      "season": 2026,
-      "home": {
-        "id": 1,
-        "name": "Atlanta Hawks",
-        "abbreviation": "ATL"
-      },
-      "away": {
-        "id": 23,
-        "name": "Philadelphia 76ers",
-        "abbreviation": "PHI"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "status": "2026-12-05T00:00:00Z",
-      "postseason": false,
-      "postponed": false
-    },
-    {
-      "id": 24974480,
-      "date": "2026-12-04",
-      "datetime": "2026-12-05T02:30:00.000Z",
-      "season": 2026,
-      "home": {
-        "id": 7,
-        "name": "Dallas Mavericks",
-        "abbreviation": "DAL"
-      },
-      "away": {
-        "id": 27,
-        "name": "San Antonio Spurs",
-        "abbreviation": "SAS"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "status": "2026-12-05T02:30:00Z",
-      "postseason": false,
-      "postponed": false
-    },
     {
       "id": 24974481,
       "date": "2026-12-05",
@@ -19359,6 +19313,305 @@
         "away": 0
       },
       "status": "2027-04-03T23:00:00Z",
+      "postseason": false,
+      "postponed": false
+    },
+    {
+      "id": 21719163,
+      "date": "2027-04-04",
+      "datetime": "2027-04-04T17:00:00.000Z",
+      "season": 2026,
+      "home": {
+        "id": 23,
+        "name": "Philadelphia 76ers",
+        "abbreviation": "PHI"
+      },
+      "away": {
+        "id": 1,
+        "name": "Atlanta Hawks",
+        "abbreviation": "ATL"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "status": "2027-04-04T17:00:00Z",
+      "postseason": false,
+      "postponed": false
+    },
+    {
+      "id": 21719164,
+      "date": "2027-04-04",
+      "datetime": "2027-04-04T18:00:00.000Z",
+      "season": 2026,
+      "home": {
+        "id": 17,
+        "name": "Milwaukee Bucks",
+        "abbreviation": "MIL"
+      },
+      "away": {
+        "id": 3,
+        "name": "Brooklyn Nets",
+        "abbreviation": "BKN"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "status": "2027-04-04T18:00:00Z",
+      "postseason": false,
+      "postponed": false
+    },
+    {
+      "id": 21719166,
+      "date": "2027-04-04",
+      "datetime": "2027-04-04T19:00:00.000Z",
+      "season": 2026,
+      "home": {
+        "id": 6,
+        "name": "Cleveland Cavaliers",
+        "abbreviation": "CLE"
+      },
+      "away": {
+        "id": 4,
+        "name": "Charlotte Hornets",
+        "abbreviation": "CHA"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "status": "2027-04-04T19:00:00Z",
+      "postseason": false,
+      "postponed": false
+    },
+    {
+      "id": 21719168,
+      "date": "2027-04-04",
+      "datetime": "2027-04-04T19:00:00.000Z",
+      "season": 2026,
+      "home": {
+        "id": 9,
+        "name": "Detroit Pistons",
+        "abbreviation": "DET"
+      },
+      "away": {
+        "id": 16,
+        "name": "Miami Heat",
+        "abbreviation": "MIA"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "status": "2027-04-04T19:00:00Z",
+      "postseason": false,
+      "postponed": false
+    },
+    {
+      "id": 21719169,
+      "date": "2027-04-04",
+      "datetime": "2027-04-04T19:00:00.000Z",
+      "season": 2026,
+      "home": {
+        "id": 7,
+        "name": "Dallas Mavericks",
+        "abbreviation": "DAL"
+      },
+      "away": {
+        "id": 18,
+        "name": "Minnesota Timberwolves",
+        "abbreviation": "MIN"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "status": "2027-04-04T19:00:00Z",
+      "postseason": false,
+      "postponed": false
+    },
+    {
+      "id": 21719170,
+      "date": "2027-04-04",
+      "datetime": "2027-04-04T19:30:00.000Z",
+      "season": 2026,
+      "home": {
+        "id": 28,
+        "name": "Toronto Raptors",
+        "abbreviation": "TOR"
+      },
+      "away": {
+        "id": 12,
+        "name": "Indiana Pacers",
+        "abbreviation": "IND"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "status": "2027-04-04T19:30:00Z",
+      "postseason": false,
+      "postponed": false
+    },
+    {
+      "id": 21719171,
+      "date": "2027-04-04",
+      "datetime": "2027-04-04T20:00:00.000Z",
+      "season": 2026,
+      "home": {
+        "id": 11,
+        "name": "Houston Rockets",
+        "abbreviation": "HOU"
+      },
+      "away": {
+        "id": 5,
+        "name": "Chicago Bulls",
+        "abbreviation": "CHI"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "status": "2027-04-04T20:00:00Z",
+      "postseason": false,
+      "postponed": false
+    },
+    {
+      "id": 21719172,
+      "date": "2027-04-04",
+      "datetime": "2027-04-04T20:30:00.000Z",
+      "season": 2026,
+      "home": {
+        "id": 13,
+        "name": "LA Clippers",
+        "abbreviation": "LAC"
+      },
+      "away": {
+        "id": 24,
+        "name": "Phoenix Suns",
+        "abbreviation": "PHX"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "status": "2027-04-04T20:30:00Z",
+      "postseason": false,
+      "postponed": false
+    },
+    {
+      "id": 21719174,
+      "date": "2027-04-04",
+      "datetime": "2027-04-04T21:00:00.000Z",
+      "season": 2026,
+      "home": {
+        "id": 8,
+        "name": "Denver Nuggets",
+        "abbreviation": "DEN"
+      },
+      "away": {
+        "id": 15,
+        "name": "Memphis Grizzlies",
+        "abbreviation": "MEM"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "status": "2027-04-04T21:00:00Z",
+      "postseason": false,
+      "postponed": false
+    },
+    {
+      "id": 21719175,
+      "date": "2027-04-04",
+      "datetime": "2027-04-04T21:00:00.000Z",
+      "season": 2026,
+      "home": {
+        "id": 29,
+        "name": "Utah Jazz",
+        "abbreviation": "UTA"
+      },
+      "away": {
+        "id": 25,
+        "name": "Portland Trail Blazers",
+        "abbreviation": "POR"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "status": "2027-04-04T21:00:00Z",
+      "postseason": false,
+      "postponed": false
+    },
+    {
+      "id": 21719176,
+      "date": "2027-04-04",
+      "datetime": "2027-04-04T22:00:00.000Z",
+      "season": 2026,
+      "home": {
+        "id": 26,
+        "name": "Sacramento Kings",
+        "abbreviation": "SAC"
+      },
+      "away": {
+        "id": 10,
+        "name": "Golden State Warriors",
+        "abbreviation": "GSW"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "status": "2027-04-04T22:00:00Z",
+      "postseason": false,
+      "postponed": false
+    },
+    {
+      "id": 21719177,
+      "date": "2027-04-04",
+      "datetime": "2027-04-04T23:30:00.000Z",
+      "season": 2026,
+      "home": {
+        "id": 20,
+        "name": "New York Knicks",
+        "abbreviation": "NYK"
+      },
+      "away": {
+        "id": 2,
+        "name": "Boston Celtics",
+        "abbreviation": "BOS"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "status": "2027-04-04T23:30:00Z",
+      "postseason": false,
+      "postponed": false
+    },
+    {
+      "id": 21719178,
+      "date": "2027-04-04",
+      "datetime": "2027-04-05T02:00:00.000Z",
+      "season": 2026,
+      "home": {
+        "id": 14,
+        "name": "Los Angeles Lakers",
+        "abbreviation": "LAL"
+      },
+      "away": {
+        "id": 27,
+        "name": "San Antonio Spurs",
+        "abbreviation": "SAS"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "status": "2027-04-05T02:00:00Z",
       "postseason": false,
       "postponed": false
     }

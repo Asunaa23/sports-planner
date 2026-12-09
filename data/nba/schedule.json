@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "sport": "nba",
-  "updatedAt": "2026-12-09T03:32:19.598Z",
+  "updatedAt": "2026-12-09T20:20:07.621Z",
   "range": {
     "start": "2026-12-09",
     "end": "2027-04-08"
@@ -545,6 +545,29 @@
         "away": 0
       },
       "status": "2026-12-11T03:30:00Z",
+      "postseason": false,
+      "postponed": false
+    },
+    {
+      "id": 25248214,
+      "date": "2026-12-11",
+      "datetime": "2026-12-12T01:00:00.000Z",
+      "season": 2026,
+      "home": {
+        "id": 2,
+        "name": "Boston Celtics",
+        "abbreviation": "BOS"
+      },
+      "away": {
+        "id": 27,
+        "name": "San Antonio Spurs",
+        "abbreviation": "SAS"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "status": "2026-12-12T01:00:00Z",
       "postseason": false,
       "postponed": false
     },

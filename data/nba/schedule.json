@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "sport": "nba",
-  "updatedAt": "2026-12-20T17:04:30.771Z",
+  "updatedAt": "2026-12-20T21:19:32.466Z",
   "range": {
     "start": "2026-12-20",
     "end": "2027-04-19"
@@ -265,10 +265,10 @@
         "abbreviation": "WAS"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 51,
+        "away": 49
       },
-      "status": "2026-12-20T20:00:00Z",
+      "status": "2nd Qtr",
       "postseason": false,
       "postponed": false
     },
@@ -288,10 +288,10 @@
         "abbreviation": "HOU"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 32,
+        "away": 40
       },
-      "status": "2026-12-20T20:30:00Z",
+      "status": "2nd Qtr",
       "postseason": false,
       "postponed": false
     },
@@ -311,10 +311,10 @@
         "abbreviation": "PHX"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 7,
+        "away": 6
       },
-      "status": "2026-12-20T21:00:00Z",
+      "status": "1st Qtr",
       "postseason": false,
       "postponed": false
     },

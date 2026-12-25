@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "sport": "nba",
-  "updatedAt": "2026-12-25T13:24:04.745Z",
+  "updatedAt": "2026-12-25T22:39:39.429Z",
   "range": {
     "start": "2026-12-25",
     "end": "2027-04-24"
@@ -265,10 +265,10 @@
         "abbreviation": "SAS"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 91,
+        "away": 93
       },
-      "status": "2026-12-25T17:00:00Z",
+      "status": "Final",
       "postseason": false,
       "postponed": false
     },
@@ -288,10 +288,10 @@
         "abbreviation": "MIA"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 131,
+        "away": 85
       },
-      "status": "2026-12-25T19:30:00Z",
+      "status": "Final",
       "postseason": false,
       "postponed": false
     },
@@ -311,10 +311,10 @@
         "abbreviation": "PHI"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 26,
+        "away": 14
       },
-      "status": "2026-12-25T22:00:00Z",
+      "status": "1st Qtr",
       "postseason": false,
       "postponed": false
     },

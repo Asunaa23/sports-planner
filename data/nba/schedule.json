@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sport": "nba",
-  "updatedAt": "2026-12-25T22:39:39.429Z",
+  "updatedAt": "2026-12-26T05:17:02.306Z",
   "range": {
-    "start": "2026-12-25",
-    "end": "2027-04-24"
+    "start": "2026-12-26",
+    "end": "2027-04-25"
   },
   "teams": [
     {
@@ -249,121 +249,6 @@
     }
   ],
   "games": [
-    {
-      "id": 21717864,
-      "date": "2026-12-25",
-      "datetime": "2026-12-25T17:00:00.000Z",
-      "season": 2026,
-      "home": {
-        "id": 20,
-        "name": "New York Knicks",
-        "abbreviation": "NYK"
-      },
-      "away": {
-        "id": 27,
-        "name": "San Antonio Spurs",
-        "abbreviation": "SAS"
-      },
-      "score": {
-        "home": 91,
-        "away": 93
-      },
-      "status": "Final",
-      "postseason": false,
-      "postponed": false
-    },
-    {
-      "id": 21717865,
-      "date": "2026-12-25",
-      "datetime": "2026-12-25T19:30:00.000Z",
-      "season": 2026,
-      "home": {
-        "id": 2,
-        "name": "Boston Celtics",
-        "abbreviation": "BOS"
-      },
-      "away": {
-        "id": 16,
-        "name": "Miami Heat",
-        "abbreviation": "MIA"
-      },
-      "score": {
-        "home": 131,
-        "away": 85
-      },
-      "status": "Final",
-      "postseason": false,
-      "postponed": false
-    },
-    {
-      "id": 21717866,
-      "date": "2026-12-25",
-      "datetime": "2026-12-25T22:00:00.000Z",
-      "season": 2026,
-      "home": {
-        "id": 14,
-        "name": "Los Angeles Lakers",
-        "abbreviation": "LAL"
-      },
-      "away": {
-        "id": 23,
-        "name": "Philadelphia 76ers",
-        "abbreviation": "PHI"
-      },
-      "score": {
-        "home": 26,
-        "away": 14
-      },
-      "status": "1st Qtr",
-      "postseason": false,
-      "postponed": false
-    },
-    {
-      "id": 21717867,
-      "date": "2026-12-25",
-      "datetime": "2026-12-26T01:00:00.000Z",
-      "season": 2026,
-      "home": {
-        "id": 18,
-        "name": "Minnesota Timberwolves",
-        "abbreviation": "MIN"
-      },
-      "away": {
-        "id": 21,
-        "name": "Oklahoma City Thunder",
-        "abbreviation": "OKC"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "status": "2026-12-26T01:00:00Z",
-      "postseason": false,
-      "postponed": false
-    },
-    {
-      "id": 21717868,
-      "date": "2026-12-25",
-      "datetime": "2026-12-26T03:30:00.000Z",
-      "season": 2026,
-      "home": {
-        "id": 10,
-        "name": "Golden State Warriors",
-        "abbreviation": "GSW"
-      },
-      "away": {
-        "id": 8,
-        "name": "Denver Nuggets",
-        "abbreviation": "DEN"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "status": "2026-12-26T03:30:00Z",
-      "postseason": false,
-      "postponed": false
-    },
     {
       "id": 21718355,
       "date": "2026-12-26",

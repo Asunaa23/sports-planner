@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "sport": "nba",
-  "updatedAt": "2026-12-26T12:42:54.384Z",
+  "updatedAt": "2026-12-26T21:35:33.655Z",
   "range": {
     "start": "2026-12-26",
     "end": "2027-04-25"
@@ -265,10 +265,10 @@
         "abbreviation": "POR"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 123,
+        "away": 113
       },
-      "status": "2026-12-26T18:00:00Z",
+      "status": "Final",
       "postseason": false,
       "postponed": false
     },
@@ -288,10 +288,10 @@
         "abbreviation": "CHA"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 66,
+        "away": 62
       },
-      "status": "2026-12-26T20:30:00Z",
+      "status": "2nd Qtr",
       "postseason": false,
       "postponed": false
     },

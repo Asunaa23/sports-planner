@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "sport": "nba",
-  "updatedAt": "2026-12-31T14:09:00.066Z",
+  "updatedAt": "2026-12-31T23:19:33.979Z",
   "range": {
     "start": "2026-12-31",
     "end": "2027-04-30"
@@ -265,10 +265,10 @@
         "abbreviation": "SAS"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 93,
+        "away": 115
       },
-      "status": "2026-12-31T18:00:00Z",
+      "status": "Final",
       "postseason": false,
       "postponed": false
     },
@@ -288,10 +288,10 @@
         "abbreviation": "MIL"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 128,
+        "away": 111
       },
-      "status": "2026-12-31T20:00:00Z",
+      "status": "Final",
       "postseason": false,
       "postponed": false
     },
@@ -311,10 +311,10 @@
         "abbreviation": "LAC"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 135,
+        "away": 123
       },
-      "status": "2026-12-31T20:00:00Z",
+      "status": "Final",
       "postseason": false,
       "postponed": false
     },
@@ -334,10 +334,10 @@
         "abbreviation": "ORL"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 110,
+        "away": 135
       },
-      "status": "2026-12-31T20:00:00Z",
+      "status": "Final",
       "postseason": false,
       "postponed": false
     },
@@ -357,10 +357,10 @@
         "abbreviation": "DEN"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 98,
+        "away": 110
       },
-      "status": "2026-12-31T21:00:00Z",
+      "status": "4th Qtr",
       "postseason": false,
       "postponed": false
     },
@@ -380,10 +380,10 @@
         "abbreviation": "BKN"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 11,
+        "away": 4
       },
-      "status": "2026-12-31T23:00:00Z",
+      "status": "1st Qtr",
       "postseason": false,
       "postponed": false
     },

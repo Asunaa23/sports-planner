@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "sport": "nba",
-  "updatedAt": "2027-01-01T14:52:54.968Z",
+  "updatedAt": "2027-01-01T23:26:35.111Z",
   "range": {
     "start": "2027-01-01",
     "end": "2027-05-01"
@@ -265,10 +265,10 @@
         "abbreviation": "SAS"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 53,
+        "away": 72
       },
-      "status": "2027-01-01T22:00:00Z",
+      "status": "3rd Qtr",
       "postseason": false,
       "postponed": false
     },
